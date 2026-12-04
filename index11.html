@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="kk" class="scroll-smooth" style="color-scheme: light only;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Запрет принудительной чёрной темы на Android (Samsung, Xiaomi, Chrome) -->
+    <meta name="color-scheme" content="light only">
+    <meta name="supported-color-schemes" content="light">
+    <meta name="theme-color" content="#071f17">
+    <title>Ерболдың 50 жас мерейтойы — Шақыру билеті</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond (Luxury Serif) & Montserrat (Clean Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        emerald: {
+                            950: '#051b14',
+                            900: '#0a291f',
+                            800: '#103b2d',
+                            700: '#174f3d',
+                        },
+                        ivory: '#faf8f2',
+                        cream: '#f3eee2',
+                        champagne: '#e8dcc4',
+                        gold: {
+                            light: '#f3e2b3',
+                            DEFAULT: '#c9a252',
+                            dark: '#9e782f',
+                            deep: '#785719'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Принудительный светлый режим для всех Android-браузеров */
+        :root, html, body {
+            color-scheme: light only !important;
+            forced-color-adjust: none !important;
+            -webkit-forced-color-adjust: none !important;
+        }
+
+        body {
+            background-color: #faf8f2 !important;
+            color: #1a2420 !important;
+            font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(201, 162, 82, 0.06) 0%, transparent 50%),
+                radial-gradient(circle at 85% 30%, rgba(10, 41, 31, 0.04) 0%, transparent 50%);
+        }
+
+        /* Subtle paper grain overlay */
+        .paper-texture {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.035'/%3E%3C/svg%3E");
+        }
+
+        /* Metallic Gold Text Effect с безопасным резервным цветом для Android */
+        .gold-metallic-text {
+            color: #b58932;
+            background: linear-gradient(
+                135deg,
+                #8f6b29 0%,
+                #d4af37 25%,
+                #f3dca0 50%,
+                #c9a252 75%,
+                #785719 100%
+            );
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 6s linear infinite;
+        }
+
+        .gold-metallic-light {
+            color: #f3e2b3;
+            background: linear-gradient(
+                135deg,
+                #d4af37 0%,
+                #f7e6b5 40%,
+                #fff7df 50%,
+                #d4af37 70%,
+                #b88d3d 100%
+            );
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 6s linear infinite;
+        }
+
+        /* Если Android-браузер не поддерживает background-clip: text */
+        @supports not (-webkit-background-clip: text) {
+            .gold-metallic-text {
+                color: #b58932 !important;
+                background: none !important;
+            }
+            .gold-metallic-light {
+                color: #f3e2b3 !important;
+                background: none !important;
+            }
+        }
+
+        @keyframes shine {
+            to {
+                background-position: 200% center;
+            }
+        }
+
+        /* Gold Foil Border & Shadow */
+        .gold-card {
+            background-color: rgba(255, 255, 255, 0.92) !important;
+            color: #1a2420 !important;
+            border: 1px solid rgba(201, 162, 82, 0.45);
+            box-shadow: 0 20px 40px -15px rgba(10, 41, 31, 0.08), 0 0 0 1px rgba(255, 255, 255, 0.7) inset;
+        }
+
+        .emerald-luxury-bg {
+            background-color: #071f17 !important;
+            background-image: radial-gradient(circle at center, #113c2e 0%, #071f17 75%, #04140f 100%) !important;
+            color: #faf8f2 !important;
+        }
+
+        /* Gold Shimmer Button */
+        .btn-gold {
+            background-color: #c9a252 !important;
+            background-image: linear-gradient(135deg, #b89143 0%, #dfc077 50%, #a37d32 100%) !important;
+            background-size: 200% auto;
+            color: #051b14 !important;
+            transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+            box-shadow: 0 10px 25px -5px rgba(163, 125, 50, 0.45);
+        }
+
+        .btn-gold:hover {
+            background-position: right center;
+            transform: translateY(-2px);
+            box-shadow: 0 15px 30px -5px rgba(163, 125, 50, 0.6);
+        }
+
+        .btn-gold:active {
+            transform: translateY(0);
+        }
+
+        /* Scroll Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Radio Selection */
+        .rsvp-option input:checked + div {
+            background: linear-gradient(135deg, #0a291f, #103b2d) !important;
+            color: #f3e2b3 !important;
+            border-color: #c9a252 !important;
+            box-shadow: 0 10px 20px -8px rgba(10, 41, 31, 0.35);
+        }
+
+        .rsvp-option input:checked + div .radio-dot {
+            border-color: #f3e2b3;
+            background-color: #c9a252;
+        }
+
+        .rsvp-option input:checked + div .radio-dot::after {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .radio-dot::after {
+            content: '';
+            display: block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #0a291f;
+            opacity: 0;
+            transform: scale(0.4);
+            transition: all 0.25s ease;
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-6px) rotate(1deg); }
+        }
+        .animate-float {
+            animation: floatSlow 6s ease-in-out infinite;
+        }
+
+        @keyframes goldPulse {
+            0% { box-shadow: 0 0 0 0 rgba(201, 162, 82, 0.65); }
+            70% { box-shadow: 0 0 0 10px rgba(201, 162, 82, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(201, 162, 82, 0); }
+        }
+        .date-highlight-pulse {
+            animation: goldPulse 2.5s infinite;
+        }
+    </style>
+</head>
+<body class="paper-texture antialiased selection:bg-gold/30 selection:text-emerald-950">
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 1 — HERO / COVER                                              -->
+    <!-- ===================================================================== -->
+    <header class="relative min-h-screen w-full emerald-luxury-bg flex flex-col items-center justify-center px-4 py-12 overflow-hidden text-center">
+        
+        <!-- Subtle Rotating Background Mandala / Kazakh Geometric Rosette -->
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.08]">
+            <svg class="w-[540px] h-[540px] sm:w-[760px] sm:h-[760px] text-gold-light" style="color: #f3e2b3;" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="200" cy="200" r="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 6"/>
+                <circle cx="200" cy="200" r="165" stroke="currentColor" stroke-width="0.75"/>
+                <circle cx="200" cy="200" r="135" stroke="currentColor" stroke-width="1.2"/>
+                <path d="M200 10 L235 165 L390 200 L235 235 L200 390 L165 235 L10 200 L165 165 Z" stroke="currentColor" stroke-width="0.8"/>
+                <path d="M65 65 L200 150 L335 65 L250 200 L335 335 L200 250 L65 335 L150 200 Z" stroke="currentColor" stroke-width="0.8"/>
+                <path d="M200 35 C220 35, 235 55, 220 75 C210 88, 190 88, 180 75 C165 55, 180 35, 200 35 Z" stroke="currentColor" stroke-width="1"/>
+                <path d="M200 365 C220 365, 235 345, 220 325 C210 312, 190 312, 180 325 C165 345, 180 365, 200 365 Z" stroke="currentColor" stroke-width="1"/>
+                <path d="M35 200 C35 180, 55 165, 75 180 C88 190, 88 210, 75 220 C55 235, 35 220, 35 200 Z" stroke="currentColor" stroke-width="1"/>
+                <path d="M365 200 C365 180, 345 165, 325 180 C312 190, 312 210, 325 220 C345 235, 365 220, 365 200 Z" stroke="currentColor" stroke-width="1"/>
+            </svg>
+        </div>
+
+        <!-- Outer Luxury Frame -->
+        <div class="relative z-10 w-full max-w-2xl mx-auto border border-gold/35 rounded-3xl p-5 sm:p-12 md:p-16 bg-emerald-950/60 shadow-[0_25px_70px_rgba(0,0,0,0.65)]" style="background-color: rgba(5, 27, 20, 0.75); border-color: rgba(201, 162, 82, 0.4);">
+            <!-- Inner Thin Frame -->
+            <div class="border border-gold/25 rounded-2xl py-9 px-4 sm:px-10 flex flex-col items-center justify-center relative" style="border-color: rgba(201, 162, 82, 0.25);">
+                
+                <!-- Corner Ornaments (SVG) -->
+                <svg class="w-8 h-8 text-gold/70 absolute top-3 left-3" style="color: #c9a252;" viewBox="0 0 40 40" fill="none">
+                    <path d="M2 38V14C2 7.37258 7.37258 2 14 2H38" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M8 32V16C8 11.5817 11.5817 8 16 8H32" stroke="currentColor" stroke-width="0.8"/>
+                    <circle cx="14" cy="14" r="2" fill="currentColor"/>
+                </svg>
+                <svg class="w-8 h-8 text-gold/70 absolute top-3 right-3 rotate-90" style="color: #c9a252;" viewBox="0 0 40 40" fill="none">
+                    <path d="M2 38V14C2 7.37258 7.37258 2 14 2H38" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M8 32V16C8 11.5817 11.5817 8 16 8H32" stroke="currentColor" stroke-width="0.8"/>
+                    <circle cx="14" cy="14" r="2" fill="currentColor"/>
+                </svg>
+                <svg class="w-8 h-8 text-gold/70 absolute bottom-3 left-3 -rotate-90" style="color: #c9a252;" viewBox="0 0 40 40" fill="none">
+                    <path d="M2 38V14C2 7.37258 7.37258 2 14 2H38" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M8 32V16C8 11.5817 11.5817 8 16 8H32" stroke="currentColor" stroke-width="0.8"/>
+                    <circle cx="14" cy="14" r="2" fill="currentColor"/>
+                </svg>
+                <svg class="w-8 h-8 text-gold/70 absolute bottom-3 right-3 rotate-180" style="color: #c9a252;" viewBox="0 0 40 40" fill="none">
+                    <path d="M2 38V14C2 7.37258 7.37258 2 14 2H38" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M8 32V16C8 11.5817 11.5817 8 16 8H32" stroke="currentColor" stroke-width="0.8"/>
+                    <circle cx="14" cy="14" r="2" fill="currentColor"/>
+                </svg>
+
+                <!-- Top Kazakh Ornament Crest -->
+                <div class="mb-4 animate-float">
+                    <svg class="w-24 h-10 text-gold-light mx-auto" style="color: #f3e2b3;" viewBox="0 0 120 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M60 6C65 6 70 11 66 17C63 21 57 21 54 17C50 11 55 6 60 6Z" stroke="currentColor" stroke-width="1.4"/>
+                        <path d="M60 21V42" stroke="currentColor" stroke-width="1.4"/>
+                        <path d="M60 28C48 28 42 18 32 18C22 18 18 26 24 32C29 37 38 34 42 28" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                        <path d="M60 28C72 28 78 18 88 18C98 18 102 26 96 32C91 37 82 34 78 28" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                        <circle cx="12" cy="28" r="2" fill="currentColor"/>
+                        <circle cx="108" cy="28" r="2" fill="currentColor"/>
+                    </svg>
+                </div>
+
+                <!-- Subtitle -->
+                <p class="uppercase tracking-[0.3em] text-xs sm:text-sm text-champagne font-light mb-3" style="color: #e8dcc4;">
+                    Мерейтойға шақыру
+                </p>
+
+                <!-- Prominent Metallic Gold "50" -->
+                <div class="relative my-1 select-none">
+                    <span class="font-serif font-bold text-[6.5rem] sm:text-[8.5rem] md:text-[9.5rem] leading-none gold-metallic-light tracking-tight block">
+                        50
+                    </span>
+                    <div class="w-28 h-[1px] bg-gradient-to-r from-transparent via-gold-light to-transparent mx-auto -mt-2 mb-4"></div>
+                </div>
+
+                <!-- Main Heading -->
+                <h1 class="font-serif text-3xl sm:text-5xl md:text-[3.25rem] font-semibold text-ivory leading-tight tracking-wide mb-6" style="color: #faf8f2;">
+                    Ерболдың <span class="gold-metallic-light italic font-bold">50 жас</span> мерей тойы
+                </h1>
+
+                <!-- Decorative Divider -->
+                <div class="flex items-center justify-center gap-3 w-full max-w-xs mx-auto my-2">
+                    <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-gold/70"></span>
+                    <span class="w-2 h-2 rotate-45 border border-gold-light bg-gold/30"></span>
+                    <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-gold/70"></span>
+                </div>
+
+                <!-- Date Preview Pill -->
+                <p class="mt-4 font-serif text-lg sm:text-xl tracking-[0.18em] text-gold-light uppercase" style="color: #f3e2b3;">
+                    26 • 12 • 2026
+                </p>
+            </div>
+        </div>
+
+        <!-- Subtle Scroll Down Indicator -->
+        <a href="#invitation" aria-label="Төмен түсу" class="relative z-10 mt-8 flex flex-col items-center text-champagne hover:text-gold-light transition-colors group" style="color: #e8dcc4;">
+            <span class="text-[11px] uppercase tracking-[0.25em] mb-2">Төмен қарай жылжытыңыз</span>
+            <div class="w-6 h-10 rounded-full border border-gold/40 flex justify-center p-1.5">
+                <div class="w-1 h-2 bg-gold-light rounded-full animate-bounce" style="background-color: #f3e2b3;"></div>
+            </div>
+        </a>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-3xl mx-auto px-4 sm:px-6 md:px-8 space-y-20 sm:space-y-28 py-16 sm:py-24" style="background-color: #faf8f2;">
+
+        <!-- ===================================================================== -->
+        <!-- SECTION 2 — INVITATION TEXT                                           -->
+        <!-- ===================================================================== -->
+        <section id="invitation" class="reveal text-center relative">
+            <div class="gold-card rounded-3xl px-6 py-12 sm:px-12 sm:py-16 relative overflow-hidden">
+                <!-- Top Ornament -->
+                <div class="flex justify-center mb-6">
+                    <svg class="w-36 h-8 text-gold" style="color: #c9a252;" viewBox="0 0 160 32" fill="none">
+                        <path d="M10 16H62M98 16H150" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+                        <path d="M80 4C84 4 88 8 84 13C81 16 79 16 76 13C72 8 76 4 80 4Z" stroke="currentColor" stroke-width="1.2"/>
+                        <path d="M80 28C84 28 88 24 84 19C81 16 79 16 76 19C72 24 76 28 80 28Z" stroke="currentColor" stroke-width="1.2"/>
+                        <circle cx="68" cy="16" r="2" fill="currentColor"/>
+                        <circle cx="92" cy="16" r="2" fill="currentColor"/>
+                    </svg>
+                </div>
+
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-semibold text-emerald-950 mb-6 tracking-wide" style="color: #051b14;">
+                    Құрметті қонақтар!
+                </h2>
+
+                <p class="font-serif text-xl sm:text-2xl md:text-[1.65rem] text-emerald-900 leading-relaxed max-w-2xl mx-auto font-normal" style="color: #0a291f;">
+                    Сіздерді асқар таудай азамат, ардақты әке, сыйлы дос 
+                    <span class="font-bold text-emerald-950 border-b border-gold/60 pb-0.5" style="color: #051b14;">Ерболдың</span> 
+                    <span class="font-bold gold-metallic-text">50 жас</span> 
+                    мерейтойына арналған ақ дастарханымыздың қадірлі қонағы болуға шақырамыз!
+                </p>
+
+                <!-- Bottom Ornament -->
+                <div class="flex justify-center mt-8">
+                    <div class="flex items-center gap-2 text-gold" style="color: #c9a252;">
+                        <span class="w-12 h-[1px] bg-gold/50"></span>
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"/>
+                        </svg>
+                        <span class="w-12 h-[1px] bg-gold/50"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- SECTION 3 — EVENT DATE & DECEMBER 2026 CALENDAR                       -->
+        <!-- ===================================================================== -->
+        <section id="event-date" class="reveal text-center">
+            <div class="mb-8">
+                <span class="uppercase tracking-[0.28em] text-xs text-gold-dark font-medium block mb-2" style="color: #9e782f;">Мерейтой күні</span>
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-semibold text-emerald-950" style="color: #051b14;">
+                    Той салтанаты
+                </h2>
+                <div class="w-20 h-[1.5px] bg-gradient-to-r from-transparent via-gold to-transparent mx-auto mt-4"></div>
+            </div>
+
+            <!-- Prominent Event Date -->
+            <div class="mb-8">
+                <p class="font-serif text-2xl sm:text-4xl font-bold tracking-[0.12em] gold-metallic-text uppercase">
+                    26 ЖЕЛТОҚСАН 2026 ЖЫЛ
+                </p>
+            </div>
+
+            <!-- Visual Calendar Card for December 2026 -->
+            <div class="gold-card rounded-3xl p-6 sm:p-10 max-w-md mx-auto shadow-xl">
+                <!-- Calendar Header -->
+                <div class="flex items-center justify-between border-b border-gold/25 pb-4 mb-6">
+                    <div class="text-left">
+                        <span class="font-serif text-2xl sm:text-3xl font-bold text-emerald-950 block" style="color: #051b14;">Желтоқсан</span>
+                        <span class="text-xs tracking-[0.2em] text-gold-dark uppercase" style="color: #9e782f;">2026 жыл</span>
+                    </div>
+                    <div class="w-11 h-11 rounded-2xl bg-emerald-950 text-gold-light flex items-center justify-center border border-gold/40 shadow-inner" style="background-color: #051b14; color: #f3e2b3;">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                            <rect x="3" y="4" width="18" height="18" rx="3"></rect>
+                            <path d="M16 2v4M8 2v4M3 10h18"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Kazakh Weekday Abbreviations (Monday First: Дс, Сс, Ср, Бс, Жм, Сб, Жк) -->
+                <div class="grid grid-cols-7 gap-1.5 sm:gap-2 mb-3 text-xs sm:text-sm font-semibold text-emerald-900/70" style="color: #103b2d;">
+                    <div class="py-1">Дс</div>
+                    <div class="py-1">Сс</div>
+                    <div class="py-1">Ср</div>
+                    <div class="py-1">Бс</div>
+                    <div class="py-1">Жм</div>
+                    <div class="py-1 text-gold-dark" style="color: #9e782f;">Сб</div>
+                    <div class="py-1 text-gold-dark" style="color: #9e782f;">Жк</div>
+                </div>
+
+                <!-- Calendar Days Grid -->
+                <div id="calendar-grid" class="grid grid-cols-7 gap-1.5 sm:gap-2 text-sm sm:text-base font-medium">
+                    <!-- JS injects days 1..31 with Dec 26 highlighted on Saturday (Сб) -->
+                </div>
+
+                <!-- Legend -->
+                <div class="mt-6 pt-4 border-t border-gold/20 flex items-center justify-center gap-2.5 text-xs sm:text-sm text-emerald-900" style="color: #0a291f;">
+                    <span class="w-3.5 h-3.5 rounded-full bg-gradient-to-br from-gold-light via-gold to-gold-dark inline-block shadow-sm" style="background-color: #c9a252;"></span>
+                    <span>26 желтоқсан (Сенбі) — Ақ дастархан күні</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- SECTION 4 — EVENT TIME                                                -->
+        <!-- ===================================================================== -->
+        <section id="event-time" class="reveal text-center">
+            <div class="gold-card rounded-3xl px-6 py-10 sm:py-12 max-w-lg mx-auto relative overflow-hidden">
+                <!-- Subtle Clock Icon Badge -->
+                <div class="w-14 h-14 rounded-full bg-emerald-950 border border-gold/50 text-gold-light flex items-center justify-center mx-auto mb-5 shadow-md" style="background-color: #051b14; color: #f3e2b3;">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9"></circle>
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3.5 2"></path>
+                    </svg>
+                </div>
+
+                <h2 class="font-serif text-2xl sm:text-3xl md:text-4xl font-semibold text-emerald-950 mb-4" style="color: #051b14;">
+                    Тойдың басталу уақыты
+                </h2>
+
+                <div class="flex items-center justify-center gap-4 my-2">
+                    <span class="h-[1px] w-12 sm:w-16 bg-gradient-to-r from-transparent to-gold"></span>
+                    <p class="font-serif text-5xl sm:text-6xl md:text-7xl font-bold gold-metallic-text tracking-wider">
+                        19:00
+                    </p>
+                    <span class="h-[1px] w-12 sm:w-16 bg-gradient-to-l from-transparent to-gold"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- SECTION 5 — VENUE / LOCATION                                          -->
+        <!-- ===================================================================== -->
+        <section id="venue" class="reveal text-center">
+            <div class="gold-card rounded-3xl px-6 py-12 sm:px-12 sm:py-14 relative overflow-hidden">
+                <!-- Location Pin Icon -->
+                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-900 to-emerald-950 border border-gold/50 text-gold-light flex items-center justify-center mx-auto mb-6 shadow-lg" style="background-color: #051b14; color: #f3e2b3;">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21c-4.5-4.5-7-8.2-7-11.5A7 7 0 0 1 19 9.5c0 3.3-2.5 7-7 11.5z"></path>
+                        <circle cx="12" cy="9.5" r="2.5"></circle>
+                    </svg>
+                </div>
+
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-semibold text-emerald-950 mb-4" style="color: #051b14;">
+                    Той салтанатының мекенжайы
+                </h2>
+
+                <div class="w-16 h-[1px] bg-gold mx-auto mb-6"></div>
+
+                <p class="font-serif text-2xl sm:text-3xl font-medium text-emerald-900 mb-8" style="color: #0a291f;">
+                    Тамерлановское шоссе, 2а/3
+                </p>
+
+                <!-- Prominent 2GIS Button -->
+                <a 
+                    href="https://2gis.kz/shymkent/geo/70000001026075096/69.549146,42.337291?inv_by=d4203bd391bd484a8ca3e69a95d51883&inv_ts=1796232402" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    class="btn-gold inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl text-emerald-950 font-semibold text-base sm:text-lg tracking-wide cursor-pointer"
+                >
+                    <svg class="w-5 h-5 text-emerald-950" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path>
+                    </svg>
+                    <span>2GIS картасынан көру</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- SECTION 6 — HOSTS                                                     -->
+        <!-- ===================================================================== -->
+        <section id="hosts" class="reveal text-center">
+            <div class="emerald-luxury-bg rounded-3xl px-6 py-12 sm:px-12 sm:py-16 border border-gold/40 shadow-2xl relative overflow-hidden">
+                <!-- Subtle Gold Corner Lines -->
+                <div class="absolute inset-3 border border-gold/20 rounded-2xl pointer-events-none"></div>
+
+                <!-- Ornamental Flourish -->
+                <svg class="w-28 h-8 text-gold-light mx-auto mb-4" style="color: #f3e2b3;" viewBox="0 0 120 32" fill="none">
+                    <path d="M10 16H45M75 16H110" stroke="currentColor" stroke-width="1"/>
+                    <path d="M60 6L66 16L60 26L54 16L60 6Z" stroke="currentColor" stroke-width="1.3"/>
+                    <circle cx="60" cy="16" r="2" fill="currentColor"/>
+                </svg>
+
+                <h2 class="uppercase tracking-[0.28em] text-sm sm:text-base text-gold-light font-medium mb-4" style="color: #f3e2b3;">
+                    Той иелері
+                </h2>
+
+                <p class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold gold-metallic-light tracking-wide">
+                    Ербол мен Ләззат
+                </p>
+
+                <!-- Bottom Flourish -->
+                <div class="flex items-center justify-center gap-3 mt-6">
+                    <span class="w-14 h-[1px] bg-gradient-to-r from-transparent to-gold-light/70"></span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-gold-light"></span>
+                    <span class="w-14 h-[1px] bg-gradient-to-l from-transparent to-gold-light/70"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- SECTION 7 — RSVP / GUEST CONFIRMATION FORM                            -->
+        <!-- ===================================================================== -->
+        <section id="rsvp" class="reveal">
+            <div class="gold-card rounded-3xl px-6 py-10 sm:px-12 sm:py-14 relative overflow-hidden">
+                <div class="text-center mb-8">
+                    <span class="uppercase tracking-[0.25em] text-xs text-gold-dark font-medium block mb-2" style="color: #9e782f;">Қонақтар тізімі</span>
+                    <h2 class="font-serif text-2xl sm:text-4xl font-semibold text-emerald-950 leading-snug" style="color: #051b14;">
+                        Құрметті қонағымыз, тойға қатысуыңызды растауыңызды сұраймыз!
+                    </h2>
+                    <div class="w-20 h-[1px] bg-gold mx-auto mt-5"></div>
+                </div>
+
+                <!-- RSVP Form -->
+                <form id="rsvp-form" class="space-y-6 max-w-xl mx-auto" novalidate>
+                    <!-- Field 1: Full Name -->
+                    <div>
+                        <label for="guest-name" class="block font-serif text-xl font-semibold text-emerald-950 mb-2" style="color: #051b14;">
+                            Аты-жөніңіз
+                        </label>
+                        <input 
+                            type="text" 
+                            id="guest-name" 
+                            name="guestName"
+                            placeholder="Аты-жөніңізді енгізіңіз"
+                            required
+                            style="background-color: #ffffff; color: #051b14;"
+                            class="w-full px-5 py-4 rounded-2xl bg-white border border-gold/50 text-emerald-950 placeholder-emerald-900/40 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/25 transition-all text-base"
+                        >
+                        <p id="name-error" class="hidden mt-2 text-xs sm:text-sm text-red-700 font-medium">
+                            Өтінеміз, аты-жөніңізді енгізіңіз.
+                        </p>
+                    </div>
+
+                    <!-- Field 2: Attendance Selection -->
+                    <div>
+                        <span class="block font-serif text-xl font-semibold text-emerald-950 mb-3" style="color: #051b14;">
+                            Тойға қатысуыңызды растаңыз
+                        </span>
+                        
+                        <div class="space-y-3" role="radiogroup" aria-label="Тойға қатысуыңызды растаңыз">
+                            <!-- Option 1 -->
+                            <label class="rsvp-option block cursor-pointer select-none">
+                                <input type="radio" name="attendance" value="Әрине, келемін" class="sr-only">
+                                <div style="background-color: #ffffff; color: #051b14;" class="flex items-center gap-4 px-5 py-4 rounded-2xl bg-white border border-gold/40 text-emerald-950 hover:border-gold transition-all duration-300">
+                                    <span class="radio-dot w-5 h-5 rounded-full border-2 border-gold flex items-center justify-center shrink-0 transition-colors"></span>
+                                    <span class="font-medium text-base sm:text-lg">Әрине, келемін</span>
+                                </div>
+                            </label>
+
+                            <!-- Option 2 -->
+                            <label class="rsvp-option block cursor-pointer select-none">
+                                <input type="radio" name="attendance" value="Жұбайыммен келемін" class="sr-only">
+                                <div style="background-color: #ffffff; color: #051b14;" class="flex items-center gap-4 px-5 py-4 rounded-2xl bg-white border border-gold/40 text-emerald-950 hover:border-gold transition-all duration-300">
+                                    <span class="radio-dot w-5 h-5 rounded-full border-2 border-gold flex items-center justify-center shrink-0 transition-colors"></span>
+                                    <span class="font-medium text-base sm:text-lg">Жұбайыммен келемін</span>
+                                </div>
+                            </label>
+
+                            <!-- Option 3 -->
+                            <label class="rsvp-option block cursor-pointer select-none">
+                                <input type="radio" name="attendance" value="Өкінішке орай, келе алмаймын" class="sr-only">
+                                <div style="background-color: #ffffff; color: #051b14;" class="flex items-center gap-4 px-5 py-4 rounded-2xl bg-white border border-gold/40 text-emerald-950 hover:border-gold transition-all duration-300">
+                                    <span class="radio-dot w-5 h-5 rounded-full border-2 border-gold flex items-center justify-center shrink-0 transition-colors"></span>
+                                    <span class="font-medium text-base sm:text-lg">Өкінішке орай, келе алмаймын</span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <p id="option-error" class="hidden mt-2 text-xs sm:text-sm text-red-700 font-medium">
+                            Өтінеміз, жауап нұсқаларының бірін таңдаңыз.
+                        </p>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="pt-2">
+                        <button 
+                            type="submit" 
+                            id="submit-btn"
+                            class="btn-gold w-full py-4 px-8 rounded-2xl text-emerald-950 font-semibold text-base sm:text-lg tracking-wide flex items-center justify-center gap-2 cursor-pointer"
+                        >
+                            <span id="submit-btn-text">Жауапты жіберу</span>
+                            <svg id="submit-spinner" class="hidden animate-spin h-5 w-5 text-emerald-950" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Success Message Box (Hidden until submitted) -->
+                <div id="rsvp-success" class="hidden max-w-xl mx-auto text-center py-8 px-6 rounded-2xl bg-emerald-950 text-ivory border border-gold/50 shadow-xl" style="background-color: #051b14; color: #faf8f2;">
+                    <div class="w-14 h-14 rounded-full bg-gold/20 border border-gold-light text-gold-light flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-gold-light mb-2" style="color: #f3e2b3;">
+                        Жауабыңыз қабылданды! Келгеніңізге қуаныштымыз!
+                    </h3>
+                    <p id="submitted-summary" class="text-sm text-champagne mt-2"></p>
+                    <button 
+                        type="button" 
+                        id="reset-rsvp-btn"
+                        class="mt-6 text-xs uppercase tracking-[0.2em] text-gold-light hover:text-white underline underline-offset-4"
+                    >
+                        Жауапты өзгерту
+                    </button>
+                </div>
+
+                <!-- Backend / Database Status & Hosts List Toggle -->
+                <div class="mt-8 pt-6 border-t border-gold/20 max-w-xl mx-auto text-center">
+                    <div id="storage-status-badge" class="inline-flex items-center gap-2 text-xs text-emerald-900 bg-cream px-3.5 py-1.5 rounded-full border border-gold/30" style="background-color: #f3eee2; color: #0a291f;">
+                        <span id="status-dot" class="w-2 h-2 rounded-full bg-gold"></span>
+                        <span id="status-text">Google Таблицаға қосылуда...</span>
+                    </div>
+
+                    <!-- Subtle Host Guest List Viewer Button -->
+                    <div class="mt-3">
+                        <button type="button" id="toggle-guests-btn" class="text-xs text-emerald-900 hover:text-emerald-950 underline underline-offset-4 transition-colors" style="color: #0a291f;">
+                            Той иелеріне арналған тізімді көру (<span id="guest-count">0</span>)
+                        </button>
+                    </div>
+
+                    <!-- Collapsible Guest List Panel -->
+                    <div id="guests-panel" class="hidden mt-4 text-left bg-white rounded-2xl p-4 sm:p-5 border border-gold/30 shadow-inner" style="background-color: #ffffff;">
+                        <div class="flex items-center justify-between border-b border-gold/20 pb-2.5 mb-3">
+                            <h4 class="font-serif text-lg font-bold text-emerald-950" style="color: #051b14;">Расталған қонақтар тізімі</h4>
+                            <span class="text-xs text-gold-dark font-medium" id="panel-mode-label">Google Таблица</span>
+                        </div>
+                        <div id="guests-list-container" class="space-y-2 max-h-60 overflow-y-auto pr-1 text-sm">
+                            <p class="text-emerald-900/60 text-xs italic">Әзірге жауаптар жоқ.</p>
+                        </div>
+                        <div id="backend-setup-note" class="hidden mt-3 p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 leading-relaxed">
+                            <strong>Ескерту:</strong> <code>GOOGLE_SCRIPT_URL</code> сілтемесі әлі көрсетілмеген, сондықтан жауаптар уақытша осы бетте ғана сақталады.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- SECTION 8 — COUNTDOWN TIMER                                           -->
+        <!-- ===================================================================== -->
+        <section id="countdown" class="reveal text-center">
+            <div class="mb-8">
+                <span class="uppercase tracking-[0.28em] text-xs text-gold-dark font-medium block mb-2" style="color: #9e782f;">Санаулы сәттер</span>
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-semibold text-emerald-950" style="color: #051b14;">
+                    Тойға дейін қалды
+                </h2>
+                <div class="w-20 h-[1px] bg-gold mx-auto mt-4"></div>
+            </div>
+
+            <!-- 4 Separate Countdown Units -->
+            <div id="countdown-grid" class="grid grid-cols-4 gap-2.5 sm:gap-5 max-w-xl mx-auto">
+                <!-- Days -->
+                <div class="emerald-luxury-bg rounded-2xl sm:rounded-3xl p-3 sm:p-6 border border-gold/40 shadow-lg flex flex-col items-center justify-center">
+                    <span id="cd-days" class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold gold-metallic-light tabular-nums">00</span>
+                    <span class="text-[11px] sm:text-sm uppercase tracking-[0.15em] text-champagne mt-2 font-medium" style="color: #e8dcc4;">Күн</span>
+                </div>
+
+                <!-- Hours -->
+                <div class="emerald-luxury-bg rounded-2xl sm:rounded-3xl p-3 sm:p-6 border border-gold/40 shadow-lg flex flex-col items-center justify-center">
+                    <span id="cd-hours" class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold gold-metallic-light tabular-nums">00</span>
+                    <span class="text-[11px] sm:text-sm uppercase tracking-[0.15em] text-champagne mt-2 font-medium" style="color: #e8dcc4;">Сағат</span>
+                </div>
+
+                <!-- Minutes -->
+                <div class="emerald-luxury-bg rounded-2xl sm:rounded-3xl p-3 sm:p-6 border border-gold/40 shadow-lg flex flex-col items-center justify-center">
+                    <span id="cd-minutes" class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold gold-metallic-light tabular-nums">00</span>
+                    <span class="text-[11px] sm:text-sm uppercase tracking-[0.15em] text-champagne mt-2 font-medium" style="color: #e8dcc4;">Минут</span>
+                </div>
+
+                <!-- Seconds -->
+                <div class="emerald-luxury-bg rounded-2xl sm:rounded-3xl p-3 sm:p-6 border border-gold/40 shadow-lg flex flex-col items-center justify-center">
+                    <span id="cd-seconds" class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold gold-metallic-light tabular-nums">00</span>
+                    <span class="text-[11px] sm:text-sm uppercase tracking-[0.15em] text-champagne mt-2 font-medium" style="color: #e8dcc4;">Секунд</span>
+                </div>
+            </div>
+
+            <!-- Event Arrived Message -->
+            <div id="celebration-arrived" class="hidden gold-card rounded-3xl p-8 max-w-xl mx-auto border-gold">
+                <p class="font-serif text-3xl sm:text-5xl font-bold gold-metallic-text">
+                    Бүгін — мереке күні!
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 9 — FINAL MESSAGE                                             -->
+    <!-- ===================================================================== -->
+    <footer class="relative emerald-luxury-bg text-center px-4 py-20 sm:py-28 overflow-hidden border-t border-gold/30">
+        <div class="max-w-2xl mx-auto relative z-10 reveal">
+            <svg class="w-32 h-12 text-gold-light mx-auto mb-8" style="color: #f3e2b3;" viewBox="0 0 140 50" fill="none">
+                <path d="M10 38C35 12 105 12 130 38" stroke="currentColor" stroke-width="1.2"/>
+                <path d="M30 42C50 24 90 24 110 42" stroke="currentColor" stroke-width="0.8" stroke-dasharray="3 3"/>
+                <path d="M70 8L74 16L82 20L74 24L70 32L66 24L58 20L66 16L70 8Z" fill="currentColor"/>
+            </svg>
+
+            <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl font-semibold text-ivory leading-tight tracking-wide" style="color: #faf8f2;">
+                Келіңіздер, тойымыздың<br>
+                <span class="gold-metallic-light italic font-bold">құрметті қонағы</span><br>
+                болыңыздар!
+            </h2>
+
+            <div class="flex items-center justify-center gap-4 mt-10">
+                <span class="w-16 sm:w-24 h-[1px] bg-gradient-to-r from-transparent to-gold-light/70"></span>
+                <span class="font-serif text-xl text-gold-light tracking-widest" style="color: #f3e2b3;">50 ЖАС</span>
+                <span class="w-16 sm:w-24 h-[1px] bg-gradient-to-l from-transparent to-gold-light/70"></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- APPLICATION LOGIC (Calendar, Countdown, Scroll Reveal & Google Sheets)-->
+    <!-- ===================================================================== -->
+    <script>
+        // ВСТАВЬТЕ ВАШУ ССЫЛКУ GOOGLE APPS SCRIPT СЮДА (между кавычек):
+        const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzB9DnVqAU33yV2RPOnGThFKhYr3pBJxEt9p1CPHs1dDisghAx-9SIaqADD73byfNDp/exec";
+
+        // ---------------------------------------------------------------------
+        // 1. DECEMBER 2026 CALENDAR GENERATOR
+        // ---------------------------------------------------------------------
+        function renderDecember2026Calendar() {
+            const grid = document.getElementById('calendar-grid');
+            if (!grid) return;
+
+            const emptyLeadingCells = 1; // Dec 1, 2026 is Tuesday (Сс)
+            const totalDaysInDec2026 = 31;
+            const targetDay = 26; // Dec 26, 2026 is Saturday (Сб)
+
+            grid.innerHTML = '';
+
+            for (let i = 0; i < emptyLeadingCells; i++) {
+                const emptyCell = document.createElement('div');
+                emptyCell.className = 'h-10 sm:h-11';
+                grid.appendChild(emptyCell);
+            }
+
+            for (let day = 1; day <= totalDaysInDec2026; day++) {
+                const cell = document.createElement('div');
+                if (day === targetDay) {
+                    cell.className = 'h-10 w-10 sm:h-11 sm:w-11 mx-auto rounded-full bg-gradient-to-br from-gold-light via-gold to-gold-dark text-emerald-950 font-bold flex items-center justify-center shadow-md date-highlight-pulse ring-2 ring-gold/40 transform scale-105';
+                    cell.style.backgroundColor = '#c9a252';
+                    cell.style.color = '#051b14';
+                    cell.setAttribute('aria-label', '26 желтоқсан (Сенбі) — Той күні');
+                } else {
+                    cell.className = 'h-10 w-10 sm:h-11 sm:w-11 mx-auto rounded-full flex items-center justify-center text-emerald-950 hover:bg-gold/15 transition-colors';
+                    cell.style.color = '#051b14';
+                }
+                cell.textContent = day;
+                grid.appendChild(cell);
+            }
+        }
+
+        // ---------------------------------------------------------------------
+        // 2. LIVE COUNTDOWN TIMER (Shymkent Time Zone: UTC+5)
+        // ---------------------------------------------------------------------
+        function initCountdown() {
+            const targetTimestamp = new Date('2026-12-26T19:00:00+05:00').getTime();
+
+            const daysEl = document.getElementById('cd-days');
+            const hoursEl = document.getElementById('cd-hours');
+            const minutesEl = document.getElementById('cd-minutes');
+            const secondsEl = document.getElementById('cd-seconds');
+            const gridEl = document.getElementById('countdown-grid');
+            const arrivedEl = document.getElementById('celebration-arrived');
+
+            function updateTimer() {
+                const now = Date.now();
+                const distance = targetTimestamp - now;
+
+                if (distance <= 0) {
+                    gridEl.classList.add('hidden');
+                    arrivedEl.classList.remove('hidden');
+                    return;
+                }
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                daysEl.textContent = String(days).padStart(2, '0');
+                hoursEl.textContent = String(hours).padStart(2, '0');
+                minutesEl.textContent = String(minutes).padStart(2, '0');
+                secondsEl.textContent = String(seconds).padStart(2, '0');
+            }
+
+            updateTimer();
+            setInterval(updateTimer, 1000);
+        }
+
+        // ---------------------------------------------------------------------
+        // 3. SCROLL REVEAL ANIMATIONS (с защитой от зависания на Android)
+        // ---------------------------------------------------------------------
+        function initScrollReveal() {
+            const reveals = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('active');
+                        }
+                    });
+                }, {
+                    threshold: 0.08,
+                    rootMargin: '0px 0px -20px 0px'
+                });
+
+                reveals.forEach(el => observer.observe(el));
+            } else {
+                reveals.forEach(el => el.classList.add('active'));
+            }
+        }
+
+        // ---------------------------------------------------------------------
+        // 4. GOOGLE SHEETS API INTEGRATION
+        // ---------------------------------------------------------------------
+        const isGoogleAppsScript = typeof google !== 'undefined' && google.script && google.script.run;
+        let sessionSubmissions = [];
+
+        const statusDot = document.getElementById('status-dot');
+        const statusText = document.getElementById('status-text');
+        const guestCountEl = document.getElementById('guest-count');
+        const guestsListContainer = document.getElementById('guests-list-container');
+        const backendSetupNote = document.getElementById('backend-setup-note');
+        const panelModeLabel = document.getElementById('panel-mode-label');
+
+        function escapeHtml(str) {
+            const div = document.createElement('div');
+            div.textContent = str;
+            return div.innerHTML;
+        }
+
+        function renderGuestList(items) {
+            guestCountEl.textContent = items.length;
+            if (!items || !items.length) {
+                guestsListContainer.innerHTML = '<p class="text-emerald-900/60 text-xs italic">Әзірге жауаптар жоқ.</p>';
+                return;
+            }
+
+            guestsListContainer.innerHTML = items.map(item => `
+                <div class="flex items-center justify-between gap-3 py-2 px-3 rounded-xl bg-ivory border border-gold/20" style="background-color: #faf8f2;">
+                    <div>
+                        <span class="font-medium text-emerald-950 block" style="color: #051b14;">${escapeHtml(item.name)}</span>
+                        ${item.time ? `<span class="text-[11px] text-emerald-900/60">${escapeHtml(item.time)}</span>` : ''}
+                    </div>
+                    <span class="text-xs px-2.5 py-1 rounded-full bg-emerald-950 text-gold-light shrink-0" style="background-color: #051b14; color: #f3e2b3;">${escapeHtml(item.attendance)}</span>
+                </div>
+            `).join('');
+        }
+
+        async function initGoogleSheetsBackend() {
+            if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL.startsWith('http')) {
+                statusDot.className = 'w-2 h-2 rounded-full bg-emerald-600';
+                statusText.textContent = 'Google Таблица қосылған (жауаптар сақталады)';
+                panelModeLabel.textContent = 'Google Таблица';
+
+                try {
+                    const response = await fetch(GOOGLE_SCRIPT_URL);
+                    const guests = await response.json();
+                    if (Array.isArray(guests)) {
+                        sessionSubmissions = guests;
+                        renderGuestList(guests);
+                    }
+                } catch (err) {
+                    console.warn('Could not fetch initial guest list:', err);
+                }
+            } else if (isGoogleAppsScript) {
+                statusDot.className = 'w-2 h-2 rounded-full bg-emerald-600';
+                statusText.textContent = 'Google Таблица қосылған';
+                panelModeLabel.textContent = 'Google Таблица';
+
+                google.script.run
+                    .withSuccessHandler((guests) => renderGuestList(guests || []))
+                    .getGuestsList();
+            } else {
+                statusDot.className = 'w-2 h-2 rounded-full bg-amber-500';
+                statusText.textContent = 'Алдын ала қарау режимі';
+                panelModeLabel.textContent = 'Сессия жады';
+                backendSetupNote.classList.remove('hidden');
+            }
+        }
+
+        function initRsvpForm() {
+            const form = document.getElementById('rsvp-form');
+            const nameInput = document.getElementById('guest-name');
+            const nameError = document.getElementById('name-error');
+            const optionError = document.getElementById('option-error');
+            const submitBtn = document.getElementById('submit-btn');
+            const submitBtnText = document.getElementById('submit-btn-text');
+            const submitSpinner = document.getElementById('submit-spinner');
+            const successBox = document.getElementById('rsvp-success');
+            const submittedSummary = document.getElementById('submitted-summary');
+            const resetBtn = document.getElementById('reset-rsvp-btn');
+            const toggleGuestsBtn = document.getElementById('toggle-guests-btn');
+            const guestsPanel = document.getElementById('guests-panel');
+
+            toggleGuestsBtn.addEventListener('click', () => {
+                guestsPanel.classList.toggle('hidden');
+            });
+
+            nameInput.addEventListener('input', () => {
+                if (nameInput.value.trim().length > 0) {
+                    nameError.classList.add('hidden');
+                }
+            });
+
+            document.querySelectorAll('input[name="attendance"]').forEach(radio => {
+                radio.addEventListener('change', () => {
+                    optionError.classList.add('hidden');
+                });
+            });
+
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+
+                const guestName = nameInput.value.trim();
+                const selectedRadio = document.querySelector('input[name="attendance"]:checked');
+
+                let isValid = true;
+                if (!guestName) {
+                    nameError.classList.remove('hidden');
+                    isValid = false;
+                } else {
+                    nameError.classList.add('hidden');
+                }
+
+                if (!selectedRadio) {
+                    optionError.classList.remove('hidden');
+                    isValid = false;
+                } else {
+                    optionError.classList.add('hidden');
+                }
+
+                if (!isValid) return;
+
+                const attendanceChoice = selectedRadio.value;
+
+                submitBtn.disabled = true;
+                submitBtnText.textContent = 'Жіберілуде...';
+                submitSpinner.classList.remove('hidden');
+
+                const showSuccess = () => {
+                    submitBtn.disabled = false;
+                    submitBtnText.textContent = 'Жауапты жіберу';
+                    submitSpinner.classList.add('hidden');
+
+                    form.classList.add('hidden');
+                    submittedSummary.textContent = `${guestName} — «${attendanceChoice}»`;
+                    successBox.classList.remove('hidden');
+                };
+
+                if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL.startsWith('http')) {
+                    try {
+                        await fetch(GOOGLE_SCRIPT_URL, {
+                            method: 'POST',
+                            mode: 'no-cors',
+                            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                            body: JSON.stringify({
+                                name: guestName,
+                                attendance: attendanceChoice
+                            })
+                        });
+
+                        sessionSubmissions.unshift({
+                            name: guestName,
+                            attendance: attendanceChoice,
+                            time: 'Қазір'
+                        });
+                        renderGuestList(sessionSubmissions);
+                        showSuccess();
+                    } catch (err) {
+                        console.error('Submit error:', err);
+                        submitBtn.disabled = false;
+                        submitBtnText.textContent = 'Жауапты жіберу';
+                        submitSpinner.classList.add('hidden');
+                        alert('Қате орын алды. Қайталап көріңіз.');
+                    }
+                } else if (isGoogleAppsScript) {
+                    google.script.run
+                        .withSuccessHandler((updatedGuests) => {
+                            if (updatedGuests) renderGuestList(updatedGuests);
+                            showSuccess();
+                        })
+                        .withFailureHandler(() => {
+                            submitBtn.disabled = false;
+                            submitBtnText.textContent = 'Жауапты жіберу';
+                            submitSpinner.classList.add('hidden');
+                            alert('Қате орын алды. Қайталап көріңіз.');
+                        })
+                        .saveRsvp(guestName, attendanceChoice);
+                } else {
+                    sessionSubmissions.unshift({
+                        name: guestName,
+                        attendance: attendanceChoice,
+                        time: 'Қазір'
+                    });
+                    renderGuestList(sessionSubmissions);
+                    showSuccess();
+                }
+            });
+
+            resetBtn.addEventListener('click', () => {
+                successBox.classList.add('hidden');
+                form.classList.remove('hidden');
+            });
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderDecember2026Calendar();
+            initCountdown();
+            initScrollReveal();
+            initRsvpForm();
+            initGoogleSheetsBackend();
+        });
+    </script>
+</body>
+</html>
